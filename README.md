@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Raina Liu — Quantum reliability · Verification · Reproducible science" />
+<img src="assets/header.svg" width="100%" alt="Raina Liu — Reliability · Verification · Reproducible science" />
 
 <a href="https://github.com/Raina-ya">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=A+system+can+look+successful+while+its+state+has+degraded.;I+build+experiments+that+make+that+gap+measurable.;Hypotheses+first+%C2%B7+fully+regenerable+%C2%B7+honestly+labeled." alt="Typing tagline" />
@@ -10,7 +10,8 @@
 
 <a href="https://doi.org/10.5281/zenodo.24360451"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24360451-a78bfa?style=for-the-badge&labelColor=0a0f1f" alt="Software DOI"/></a>
 <a href="https://osf.io/y7m29/"><img src="https://img.shields.io/badge/OSF-preregistered-5eead4?style=for-the-badge&logo=osf&logoColor=white&labelColor=0a0f1f" alt="OSF preregistered"/></a>
-<a href="https://github.com/Raina-ya/bias-probe-visibility/blob/main/docs/results/hardware_readout_v1.md"><img src="https://img.shields.io/badge/IBM_Quantum-first_hardware_run-f0abfc?style=for-the-badge&logo=ibm&logoColor=white&labelColor=0a0f1f" alt="First hardware run"/></a>
+<a href="https://doi.org/10.5281/zenodo.24443391"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24443391-f0abfc?style=for-the-badge&labelColor=0a0f1f" alt="sense-correct-abstain DOI"/></a>
+<a href="https://github.com/Raina-ya/sense-correct-abstain/blob/main/followup/ibm-hardware-pilot/RESULTS.md"><img src="https://img.shields.io/badge/IBM_Quantum-2_hardware_studies-fbbf24?style=for-the-badge&logo=ibm&logoColor=white&labelColor=0a0f1f" alt="Two hardware studies"/></a>
 
 </div>
 
@@ -18,12 +19,12 @@
 
 ## ⚛️ What I work on
 
-My research looks at **reliability, verification, and benchmarking in noisy quantum computation** — the cases where a result passes one metric while the thing it was supposed to measure has already gone wrong. I combine analytic derivation, numerical simulation, regression tests, and preregistration so that every claim can be checked end to end.
+My research looks at **reliability and verification**: the cases where a result passes one metric while the thing it was supposed to measure has already gone wrong. So far my testbed has been **noisy quantum computation** — error mitigation, runtime detection, decision policies, and the metadata those decisions rest on. I combine analytic derivation, numerical simulation, regression tests, and preregistration so that every claim can be checked end to end, and I publish negative results with the same care as positive ones.
 
 ## 🧭 Research arc
 
 <p align="center">
-  <img src="assets/pipeline.svg" width="100%" alt="Research arc: 01 Benchmark (adaptive-qem-benchmark) → 02 Detect (bias-probe-visibility) → 03 Decide (sense-correct-abstain)" />
+  <img src="assets/pipeline.svg" width="100%" alt="Research arc: 01 Benchmark (adaptive-qem-benchmark) → 02 Detect (bias-probe-visibility) → 03 Decide (sense-correct-abstain) → 04 Audit (quantum-calibration-staleness)" />
 </p>
 
 ## 🔬 Projects
@@ -49,23 +50,36 @@ My research looks at **reliability, verification, and benchmarking in noisy quan
 </p>
 
 <a href="https://github.com/Raina-ya/sense-correct-abstain">
-  <img src="assets/card-sca.svg" width="100%" alt="sense-correct-abstain — planning, M3. Gate 1 design locked on 2026-11-20; no experiment run yet." />
+  <img src="assets/card-sca.svg" width="100%" alt="sense-correct-abstain — complete, v1.0. Four prelocked gates (1A fail, 1B pass, 2 pass, 3 fail), stopped at M6; IBM hardware pilot HW-P1 found precision inconclusive; 62-slide talk and technical report." />
 </a>
 
 <p align="center">
-  <a href="https://github.com/Raina-ya/sense-correct-abstain/blob/main/docs/research_program_plan_v0.md"><b>🗺️ Research plan</b></a> ·
-  <a href="https://github.com/Raina-ya/sense-correct-abstain/blob/main/docs/freeze/gate1_design_lock.md"><b>🔒 Gate 1 lock</b></a>
+  <a href="https://github.com/Raina-ya/sense-correct-abstain/blob/main/paper/technical_report_v1.pdf"><b>📄 Technical report</b></a> ·
+  <a href="https://github.com/Raina-ya/sense-correct-abstain/blob/main/presentation/slides.pdf"><b>🎞️ 62-slide talk</b></a> ·
+  <a href="https://github.com/Raina-ya/sense-correct-abstain/blob/main/followup/ibm-hardware-pilot/RESULTS.md"><b>🖥️ IBM pilot</b></a> ·
+  <a href="https://github.com/Raina-ya/sense-correct-abstain/blob/main/docs/claim_ledger.md"><b>📒 Claim ledger</b></a>
+</p>
+
+<a href="https://github.com/Raina-ya/quantum-calibration-staleness">
+  <img src="assets/card-qcs.svg" width="100%" alt="quantum-calibration-staleness — in progress, pre-registration. Audits how far backend calibration timestamps understate benchmark age; 160 screened records, 13 close papers, two blind windows." />
+</a>
+
+<p align="center">
+  <a href="https://github.com/Raina-ya/quantum-calibration-staleness/blob/main/docs/protocol_freeze_candidate.md"><b>🧊 Protocol candidate</b></a> ·
+  <a href="https://github.com/Raina-ya/quantum-calibration-staleness/blob/main/docs/decision_log.md"><b>🧭 Decision log</b></a> ·
+  <a href="https://github.com/Raina-ya/quantum-calibration-staleness/blob/main/docs/collision_check_route_b.md"><b>🔍 Prior-art check</b></a>
 </p>
 
 ## 🗓️ Recent milestones
 
 | Date | Milestone |
 | :--- | :--- |
-| **2026-11-20** | `sense-correct-abstain` — Gate 1 mathematical spec and design lock frozen (M3) |
-| **2026-11-19** | `bias-probe-visibility` — paper v4.2: related-work section with 80 verified citations |
-| **2026-11-19** | `bias-probe-visibility` — v1.1 released with a first hardware addendum on `ibm_marrakesh`; registered prediction held |
-| **2026-11** | `bias-probe-visibility` — v1.0 released with Zenodo DOI; confirmatory holdout read once |
-| **2026-11** | `adaptive-qem-benchmark` — selector audit and hardware readiness review concluded as documented no-gos |
+| **2026‑12‑01** | `quantum-calibration-staleness` — pre-freeze verification, claim audit, and OSF registration packet prepared |
+| **2026‑11‑30** | `quantum-calibration-staleness` — started; scope narrowed to a technical note after a prior-art collision check |
+| **2026‑11‑23** | `sense-correct-abstain` — technical report, 62-slide talk, and locked IBM hardware pilot (HW-P1) reported |
+| **2026‑11‑22** | `sense-correct-abstain` — v1.0.0 archived on Zenodo with the full negative result and errata trail |
+| **2026‑11‑19** | `bias-probe-visibility` — v1.1 released with a first hardware addendum on `ibm_marrakesh`; registered prediction held |
+| **2026‑11** | `adaptive-qem-benchmark` — selector audit and hardware readiness review concluded as documented no-gos |
 
 ## 🧰 Toolkit
 
