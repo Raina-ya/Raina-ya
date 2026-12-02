@@ -104,4 +104,4 @@ My research looks at **reliability, verification, and benchmarking in noisy quan
 
 </div>
 
-<!-- profile v2 ¡P 2026-11 -->
+<!-- profile v2 Â· 2026-11 -->
